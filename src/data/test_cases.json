@@ -1,0 +1,7 @@
+[
+  {
+    "id": "test_001",
+    "query": "What are the first-line treatments for hypertension?",
+    "expected_category": "treatment"
+  }
+]

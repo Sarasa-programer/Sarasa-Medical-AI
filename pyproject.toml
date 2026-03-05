@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sarasa-medical-ai"
+version = "0.0.1"
+description = "Enterprise-grade clinical AI platform with multi-agent RAG"
+requires-python = ">=3.10"
